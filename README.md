@@ -23,6 +23,8 @@
 
 | Quest | Scroll |
 | --- | --- |
+| 🎵 **[Riddim Riot](https://github.com/RamonGebben/riddim-riot)** | A top-down twin-stick rhythm shooter for browser, desktop or phone. Every weapon is a dubstep bass synth and every shot lands on the beat, so the way you fight writes the track. [Play it →](https://riddimriot.com) |
+| ✂️ **[CosplayShapes](https://github.com/RamonGebben/CosplayShapes)** | Free pattern templates for cosplay and props. Pick a shape, enter your measurements and print it true to scale on A4 or Letter, or send an SVG to your cutter. [Try it →](https://cosplay-shapes.vercel.app) |
 | ⚔️ **[kernel-dm-toolbox](https://github.com/RamonGebben/kernel-dm-toolbox)** | A self-hosted DM toolbox for one campaign: initiative tracker, SRD 5.2 spell lookup and a fog-of-war battle map, each with a player-facing second screen. |
 | 🔪 **[mise](https://github.com/RamonGebben/mise)** | *Mise en place* for code: my conventions packaged as shared configs and Claude Code plugins. One `npx` and a project is set up my way. |
 | 📸 **[HyvesFoto.nl](https://github.com/RamonGebben/HyvesFoto.nl)** | Crop and collage photos for the Hyves timeline, entirely in the browser. Nothing gets uploaded and nobody gets cropped through the face. |
@@ -41,6 +43,10 @@
   <a href="https://www.linkedin.com/in/ramon-gebben-88039b85/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.instagram.com/kernel.cosplay/"><img alt="Instagram @kernel.cosplay" src="https://img.shields.io/badge/kernel.cosplay-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="http://ra-ge.net"><img alt="ra-ge.net" src="https://img.shields.io/badge/ra--ge.net-7a1f2b?style=for-the-badge&logo=firefoxbrowser&logoColor=e8c872" /></a>
+</p>
+
+<p>
+  <a href="https://ko-fi.com/T6T1M98RD"><img alt="Support me on Ko-fi" src="https://ko-fi.com/img/githubbutton_sm.svg" /></a>
 </p>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:7a1f2b,100:2b1331&height=100&section=footer" />
